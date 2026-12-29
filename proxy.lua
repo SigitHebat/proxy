@@ -343,6 +343,7 @@ local TOMBOL_DC = "add_url_button|dc|" .. DISCORD .. "|noflags|" .. DISCORD .. "
 local function menuKey(pesan)
     local body = table.concat({
         "set_bg_color|0,80,0,200|",
+        "set_border_color|0,55,18,220|",
         "add_label_with_icon|big|`2FAQQ PROXY LOGIN``|left|7188|",
         "add_smalltext|`wno have the key? get the key at channel (`2#Get-key`w)``|left|",
         "add_spacer|small|",
@@ -363,7 +364,8 @@ end
 
 local function menuOpsi()
     local body = table.concat({
-        "set_default_color|`w",
+        "set_bg_color|0,80,0,200|",
+        "set_border_color|0,55,18,220|",
         "add_quick_exit|",
         "add_label_with_icon|big|`2PENGATURAN PROXY``|left|242|",
                 "add_spacer|small|",
@@ -381,7 +383,8 @@ end
 local function menuUtama()
     local me = namaSaya()
     local body = table.concat({
-        "set_default_color|`w",
+        "set_bg_color|0,80,0,200|",
+        "set_border_color|0,55,18,220|",
         "add_quick_exit|",
         "add_label_with_icon|big|`2FAQQ PROXY `7| `aMENU``|left|758|",
                 "add_textbox|`2User: `w" .. (me ~= "" and me or "Player") .. "``|left|",
@@ -407,15 +410,16 @@ end
 
 local function menuCommand()
     local body = table.concat({
-        "set_default_color|`w",
+        "set_bg_color|0,80,0,200|",
+        "set_border_color|0,55,18,220|",
         "add_quick_exit|",
         "add_label_with_icon|big|`2FAQQ PROXY `7| `aCOMMANDS``|left|32|",
                 "add_label_with_icon|small|`2Lock Commands``|left|1422|",
         "add_smalltext|`2/daw `w- Drop all locks``|left|",
-        "add_smalltext|`2/cd `a<jml> `w- Custom drop (smart break)``|left|",
-        "add_smalltext|`2/wd `a<jml> `w- Drop WL``|left|",
-        "add_smalltext|`2/dd `a<jml> `w- Drop DL``|left|",
-        "add_smalltext|`2/bd `a<jml> `w- Drop BGL``|left|",
+        "add_smalltext|`2/cd `a<amount> `w- Custom drop (smart break)``|left|",
+        "add_smalltext|`2/wd `a<amount> `w- Drop WL``|left|",
+        "add_smalltext|`2/dd `a<amount> `w- Drop DL``|left|",
+        "add_smalltext|`2/bd `a<amount> `w- Drop BGL``|left|",
         "add_smalltext|`2/bal `w- Cek total balance``|left|",
         "add_spacer|small|",
         "add_label_with_icon|small|`2CSN & Tax Commands``|left|758|",
@@ -453,7 +457,8 @@ local function menuStats()
     local p1s = POS1 and (POS1.x .. "," .. POS1.y) or "unset"
     local p2s = POS2 and (POS2.x .. "," .. POS2.y) or "unset"
     local body = table.concat({
-        "set_default_color|`w",
+        "set_bg_color|0,80,0,200|",
+        "set_border_color|0,55,18,220|",
         "add_quick_exit|",
         "add_label_with_icon|big|`2FAQQ STATS``|left|9474|",
                 "add_textbox|`2Earned Tax: `a" .. formatSmart(EARNED_WL) .. "``|left|",
@@ -469,7 +474,8 @@ end
 
 local function menuController()
     local body = table.concat({
-        "set_default_color|`w",
+        "set_bg_color|0,80,0,200|",
+        "set_border_color|0,55,18,220|",
         "add_quick_exit|",
         "add_label_with_icon|big|`2FAQQ CONTROLLER``|left|482|",
                 "text_scaling_string|SubstoIptxtxD",
@@ -484,7 +490,8 @@ end
 
 local function menuCSN()
     local body = table.concat({
-        "set_default_color|`w",
+        "set_bg_color|0,80,0,200|",
+        "set_border_color|0,55,18,220|",
         "add_quick_exit|",
         "add_label_with_icon|big|`2FAQQ CSN``|left|758|",
                 "add_textbox|`2Earned: `a" .. formatSmart(EARNED_WL) .. "  `7|  `2Tax: `a" .. STAX .. "%``|left|",
@@ -503,7 +510,8 @@ end
 local function menuPlayer()
     local stMod = MODFLY_ON and "`2Enabled``" or "`4Disabled``"
     local body = table.concat({
-        "set_default_color|`w",
+        "set_bg_color|0,80,0,200|",
+        "set_border_color|0,55,18,220|",
         "add_quick_exit|",
         "add_label_with_icon|big|`2FAQQ PLAYER``|left|10864|",
                 "add_textbox|`2ModFly: " .. stMod .. "  `7|  `2Step: `a" .. NMOVE .. "``|left|",
@@ -526,7 +534,8 @@ end
 
 local function menuCamera()
     local body = table.concat({
-        "set_default_color|`w",
+        "set_bg_color|0,80,0,200|",
+        "set_border_color|0,55,18,220|",
         "add_quick_exit|",
         "add_label_with_icon|big|`2FAQQ CAMERA``|left|1436|",
                 "add_textbox|`2Runned at: `a" .. SCRIPT_TIME .. "``|left|",
@@ -541,7 +550,8 @@ end
 
 local function growscan()
     dialog(table.concat({
-        "set_default_color|`w",
+        "set_bg_color|0,80,0,200|",
+        "set_border_color|0,55,18,220|",
         "add_quick_exit|",
         "add_label_with_icon|big|`2GROWSCAN``|left|6016|",
                 "add_button|blok|`2World Blocks``|noflags|0|0|",
