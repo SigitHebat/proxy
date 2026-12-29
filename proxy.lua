@@ -342,7 +342,7 @@ local TOMBOL_DC = "add_url_button|dc|" .. DISCORD .. "|noflags|" .. DISCORD .. "
 
 local function menuKey(pesan)
     local body = table.concat({
-        "set_default_color|`w",
+        "set_bg_color|0,0,0|120|`w",
         "add_label_with_icon|big|`2FAQQ PROXY LOGIN``|left|7188|",
         "add_smalltext|`wno have the key? get the key at channel (`2#Get-key`w)``|left|",
         "add_spacer|small|",
