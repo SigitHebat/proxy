@@ -4,8 +4,8 @@
 -- =====================================================
 
 local KEYS_URL = "https://raw.githubusercontent.com/SigitHebat/proxy/main/keys.txt"
-local DISCORD = "https://discord.gg/faqqProxy"
-local PROMO_TEXT = "proxy made by faqq join discord"
+local DISCORD = "`2https://discord.gg/288duph7S"
+local PROMO_TEXT = "`2FaqqProxy `0: https://discord.gg/288duph7S"
 local PROMO_INTERVAL_MENIT = 5 -- ubah ke 5 atau 10 (menit)
 
 local login = false
@@ -16,7 +16,7 @@ local ID_BGL = 7188
 local ID_GEMS = 112
 
 local FAST_DROP = false
-local STAX = 10 -- Default Tax %
+local STAX = 5 -- Default Tax %
 local BET_WL = 500
 local EARNED_WL = 0
 local MODFLY_ON = false
@@ -433,7 +433,7 @@ local function menuCommand()
         "add_smalltext|`2/b2 `w- Drop tax ke B2``|left|",
         "add_spacer|small|",
         "add_label_with_icon|small|`2Misc & Scan``|left|2376|",
-        "add_smalltext|`2/tarik `w- Sedot pos 1 & 2``|left|",
+        "add_smalltext|`2/tp `w- Sedot pos 1 & 2``|left|",
         "add_smalltext|`2/wp `a<world> `w- Masuk world``|left|",
         "add_smalltext|`2/back `w- Kembali ke world lama``|left|",
         "add_smalltext|`2/gs `w- GrowScan``|left|",
