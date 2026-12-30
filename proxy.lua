@@ -501,7 +501,7 @@ local function menuCommand()
         "add_smalltext|`9/ame `1- Auto /me message|left|",
         "add_spacer|small|",
         "add_smalltext|`9Thankyou For using FaqqProxy|left|",
-        tombolDC
+        tombolDC,
         "add_button|bk0|Back Menu|noflags|0|0|",
         "end_dialog|menu_cmd|Tutup||",
         "add_quick_exit|"
