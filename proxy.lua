@@ -495,13 +495,13 @@ local function menuCommand()
         "add_smalltext|`9/dd [ amount ] `1- Drop Diamond Lock|left|",
         "add_smalltext|`9/bd [ amount ] `1- Drop Blue gem Lock|left|",
         "add_spacer|small|",
-        "add_label_with_icon|`1Another Command|left|32|",
+        "add_label_with_icon|small|`1Another Command|left|32|",
         "add_smalltext|`9/Option `1- Open option menu|left|",
         "add_smalltext|`9/sg `1- Show Gems |left|",
         "add_smalltext|`9/ame `1- Auto /me message|left|",
         "add_spacer|small|",
         "add_smalltext|`9Thankyou For using FaqqProxy|left|",
-        TombolDC
+        tombolDC
         "add_button|bk0|Back Menu|noflags|0|0|",
         "end_dialog|menu_cmd|Tutup||",
         "add_quick_exit|"
@@ -516,7 +516,7 @@ local function menu()
         "add_label_with_icon|big|Faqq`1Proxy ``|left|1790|",
         "add_spacer|small|",
         "add_label_with_icon|small|`9Proxy By `1FaqEvolve `0- `2Beta `9Edition|left|3802|",
-        TombolDC,
+        tombolDC,
         "add_spacer|small|",
         "text_scaling_string|SubsToIptxtxD",
         "add_button_with_icon|cmd|`2MainMenu``|staticGreenFrame|1790|",
