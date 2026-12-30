@@ -27,7 +27,7 @@ local login = false
 
 local WL, DL, BGL = 242, 1796, 7188
 
-local LOG_MAX = 100
+local LOG_MAX = 70
 local logDrop, logCollect = {}, {}
 
 local function catat(daftar, teks)
