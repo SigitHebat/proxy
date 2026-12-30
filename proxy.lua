@@ -39,7 +39,7 @@ local namaLock = { [WL] = "World Lock", [DL] = "Diamond Lock", [BGL] = "Blue Gem
 
 local function cukup(id, jumlah)
     if growtopia.checkInventoryCount(id) >= jumlah then return true end
-    LogToConsole("[Proxy] " .. growtopia.getItemName(id) .. " tidak cukup")
+    LogToConsole("[`9Faqq`1Proxy `0] " .. growtopia.getItemName(id) .. " tidak cukup")
     return false
 end
 
@@ -62,7 +62,7 @@ end
 local autoMe = false
 
 -- overlay teks otomatis tiap 5 menit
-local OVERLAY_TEKS = "`2FaqqProxy `0: https://discord.gg/TprN3BVEk"
+local OVERLAY_TEKS = "Faqq`1Proxy `9: https://discord.gg/TprN3BVEk"
 local OVERLAY_INTERVAL_MS = 5 * 60 * 1000
 local overlayStarted = false
 
