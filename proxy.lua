@@ -97,7 +97,7 @@ local function menuKey(pesan)
         "add_spacer|small|",
         "add_midtext|`9Enter your license key to unlock all features.|left|",
         "add_smalltext|`9Register Your GrowId in discord (#getkey) before activating.|left|",
-        "add_smalltext|`9Don't have a key? Buy one here
+        "add_smalltext|`9Don't have a key? Buy one here|left|",
         tombolDC,
         "add_textbox|" .. (pesan or "Masukkan key kamu untuk lanjut.") .. "|left|",
         "add_text_input|key|Key:||30|",
