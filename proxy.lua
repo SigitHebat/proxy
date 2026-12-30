@@ -63,7 +63,7 @@ local autoMe = false
 
 -- overlay teks otomatis tiap 5 menit
 local OVERLAY_TEKS = "Faqq`1Proxy `9: https://discord.gg/TprN3BVEk"
-local OVERLAY_INTERVAL_MS = 5 * 60 * 1000
+local OVERLAY_INTERVAL_MS = 2 * 60 * 1000
 local overlayStarted = false
 
 local function mulaiOverlay()
