@@ -1098,7 +1098,7 @@ local function onCommand(type, pkt)
                 login = true
                 gemsLama = (type(getGems) == "function" and (pcall(getGems) and getGems() or 0)) or 0
                 local me = getLocal(); if me then sendVariant({ v1 = "OnTalkBubble", v2 = me.netID or me.netid, v3 = "`2Proxy Faqq Loader Run" }) end
-                LogToConsole("`2Proxy Faqq Loader Run")
+                LogToConsole("FAQQ`1PROXY `9By - Faqq Evolve Active")
                 mulaiOverlay()
                 mulaiShowGems()
                 menu()
@@ -1620,9 +1620,8 @@ local function tampilkanBalance()
     local dl = growtopia.checkInventoryCount(DL) or 0
     local bgl = growtopia.checkInventoryCount(BGL) or 0
     local total = wl + dl * 100 + bgl * 10000
-    LogToConsole("[`9Faqq`1Proxy`0] `2Balance kamu:`0 " .. wl .. "`9 WL, `0" .. dl .. "` eDL, `0" .. bgl .. " `qBGL (`2" .. total .. " LOCK`)")
+    LogToConsole("[`9Faqq`1Proxy`0] `2Balance kamu:`0 " .. wl .. "`9 WL, `0" .. dl .. "`eDL, `0" .. bgl .. " `qBGL (`2" .. total .. " LOCK`)")
 end
-
 
 -- ===== Tombol di mod menu (GrowLauncher UserInterface / onvalue) =====
 local function initHostModMenu()
@@ -1641,10 +1640,10 @@ local function initHostModMenu()
         ui:addInputString("Tax %", tostring(TAX), "Tax", "contoh 2,5", "Edit", "ph_tax")
 
         if type(addCategory) == "function" then
-            addCategory("Host", "Star")
+            addCategory("FaqqProxy", "Star")
         end
         if type(addIntoModule) == "function" then
-            addIntoModule(ui:generateJSON(), "Host")
+            addIntoModule(ui:generateJSON(), "FaqqProxy")
         end
     end)
     if not ok and type(LogToConsole) == "function" then
