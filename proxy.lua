@@ -1620,7 +1620,7 @@ local function tampilkanBalance()
     local dl = growtopia.checkInventoryCount(DL) or 0
     local bgl = growtopia.checkInventoryCount(BGL) or 0
     local total = wl + dl * 100 + bgl * 10000
-    LogToConsole("[`9Faqq`1Proxy`0] `2Balance kamu:`0 " .. wl .. "`9 WL, `0" .. dl .. "`e DL, `0" .. bgl .. " `qBGL "(`2 You Have " .. total .. " World Lock`)")
+    LogToConsole("[`9Faqq`1Proxy`0] `2Balance kamu:`0 " .. wl .. "`9 WL, `0" .. dl .. "`e DL, `0" .. bgl .. " `qBGL `0(`2 You Have " .. total .. " World Lock`))")
 end
 
 -- ===== Tombol di mod menu (GrowLauncher UserInterface / onvalue) =====
