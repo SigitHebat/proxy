@@ -1659,7 +1659,7 @@ local function cekBubbleGems()
     gemsTerakhir = sekarang
     if gemsTerkumpul > 0 and (now - waktuAmbilGems) >= BUBBLE_JEDA_MS and (now - waktuKirimBubble) >= BUBBLE_COOLDOWN_MS then
         if type(growtopia) == "table" and type(growtopia.sendChat) == "function" then
-            pcall(growtopia.sendChat, "Collected +" .. math.floor(gemsTerkumpul) .. " Gems")
+            pcall(growtopia.sendChat, "`9Collected `2+" .. math.floor(gemsTerkumpul) .. " `9Gems")
         end
         waktuKirimBubble = now
         gemsTerkumpul = 0
