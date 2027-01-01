@@ -31,7 +31,7 @@ local function keyValid(key)
 end
 
 -- ganti dengan link invite Discord milikmu
-local DISCORD = "https://discord.gg/TprN3BVEk"
+local DISCORD = "https://linktr.ee/FaqqProxy"
 local login = false
 
 local WL, DL, BGL = 242, 1796, 7188
