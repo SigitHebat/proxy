@@ -31,7 +31,7 @@ local function keyValid(key)
 end
 
 -- ganti dengan link invite Discord milikmu
-local DISCORD = "https://discord.gg/TprN3BVEk"
+local DISCORD = "https://linktr.ee/FaqqProxy"
 local login = false
 
 local WL, DL, BGL = 242, 1796, 7188
@@ -937,8 +937,8 @@ local function menuOpsi()
         "add_label_with_icon|big|`1Options|left|242|",
         "add_spacer|small|",
         "add_button|ame|Auto /me: " .. status(autoMe) .. "|noflags|0|0|",
-        "add_button|sg|Angka Gems: " .. status(angkaGemsEnabled) .. "|noflags|0|0|",
-        "add_button|bgems|Bubble Gems: " .. status(bubbleGemsEnabled) .. "|noflags|0|0|",
+        "add_button|sg|Show Gems: " .. status(angkaGemsEnabled) .. "|noflags|0|0|",
+        "add_button|bgems|Show Collect Gems: " .. status(bubbleGemsEnabled) .. "|noflags|0|0|",
         "add_button|aacc|Auto Access: " .. status(autoAccessEnabled) .. "|noflags|0|0|",
         "add_button|awl|Auto WL ke DL: " .. status(autoWl) .. "|noflags|0|0|",
         "add_button|abgl|Auto BGL Telephone: " .. status(autoBgl) .. "|noflags|0|0|",
@@ -1639,8 +1639,8 @@ local autoAccessEnabled = true
 local prefixConsoleEnabled = true
 
 -- [1] Bubble Gems (ondraw -> chat +X Gems anti-spam)
-local BUBBLE_JEDA_MS = 500
-local BUBBLE_COOLDOWN_MS = 5000
+local BUBBLE_JEDA_MS = 200
+local BUBBLE_COOLDOWN_MS = 500
 local gemsTerakhir = (type(getGems) == "function" and (pcall(getGems) and getGems() or 0)) or 0
 local gemsTerkumpul = 0
 local waktuAmbilGems = 0
@@ -1902,7 +1902,7 @@ local function tampilkanBalance()
     local dl = growtopia.checkInventoryCount(DL) or 0
     local bgl = growtopia.checkInventoryCount(BGL) or 0
     local total = wl + dl * 100 + bgl * 10000
-    LogToConsole("[`9Faqq`1Proxy`0] `2Balance kamu:`0 " .. wl .. "`9 WL, `0" .. dl .. "` eDL, `0" .. bgl .. " `qBGL (`2" .. total .. " LOCK`)")
+    LogToConsole("[`9Faqq`1Proxy`0] `2Balance kamu:`0 " .. wl .. "`9 WL, `0" .. dl .. "`e DL, `0" .. bgl .. " `qBGL (`2You Balance Total " .. total .. " World Lock`)")
 end
 
 
