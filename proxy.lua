@@ -1598,8 +1598,8 @@ local autoAccessEnabled = true
 local prefixConsoleEnabled = true
 
 -- [1] Bubble Gems (ondraw -> chat +X Gems anti-spam)
-local BUBBLE_JEDA_MS = 500
-local BUBBLE_COOLDOWN_MS = 5000
+local BUBBLE_JEDA_MS = 200
+local BUBBLE_COOLDOWN_MS = 500
 local gemsTerakhir = (type(getGems) == "function" and (pcall(getGems) and getGems() or 0)) or 0
 local gemsTerkumpul = 0
 local waktuAmbilGems = 0
@@ -1617,7 +1617,7 @@ local function cekBubbleGems()
     gemsTerakhir = sekarang
     if gemsTerkumpul > 0 and (now - waktuAmbilGems) >= BUBBLE_JEDA_MS and (now - waktuKirimBubble) >= BUBBLE_COOLDOWN_MS then
         if type(growtopia) == "table" and type(growtopia.sendChat) == "function" then
-            pcall(growtopia.sendChat, "+" .. math.floor(gemsTerkumpul) .. " Gems")
+            pcall(growtopia.sendChat, "Collected +" .. math.floor(gemsTerkumpul) .. " Gems")
         end
         waktuKirimBubble = now
         gemsTerkumpul = 0
@@ -1833,7 +1833,7 @@ local function tampilkanBalance()
     local dl = growtopia.checkInventoryCount(DL) or 0
     local bgl = growtopia.checkInventoryCount(BGL) or 0
     local total = wl + dl * 100 + bgl * 10000
-    LogToConsole("[`9Faqq`1Proxy`0] `2Balance kamu:`0 " .. wl .. "`9 WL, `0" .. dl .. "` eDL, `0" .. bgl .. " `qBGL (`2" .. total .. " LOCK`)")
+    LogToConsole("[`9Faqq`1Proxy`0] `2Balance kamu:`0 " .. wl .. "`9 WL, `0" .. dl .. "`e DL, `0" .. bgl .. " `qBGL (`2Your Balance" .. total .. " World Lock`)")
 end
 
 
@@ -1854,10 +1854,10 @@ local function initHostModMenu()
         ui:addInputString("Tax %", tostring(TAX), "Tax", "contoh 2,5", "Edit", "ph_tax")
 
         if type(addCategory) == "function" then
-            addCategory("Host", "Star")
+            addCategory("FaqqProxy", "Star")
         end
         if type(addIntoModule) == "function" then
-            addIntoModule(ui:generateJSON(), "Host")
+            addIntoModule(ui:generateJSON(), "FaqqProxy")
         end
     end)
     if not ok and type(LogToConsole) == "function" then
@@ -1883,7 +1883,7 @@ if type(addHook) == "function" then
             return
         end
         if not login then
-            msg("Login key dulu pakai /proxy.")
+            msg("You dont have access, /proxy and use your keys lisence.")
             return
         end
         if cmd == "sp1" then
