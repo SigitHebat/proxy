@@ -357,7 +357,7 @@ local function dropTaxHere(total)
                 msg("Drop DT belum terverifikasi berkurang; pot TIDAK di-reset.")
             end
         end)
-        sleepMs(350)
+        sleepMs(150)
         sedangDrop = false
         if not ok then msg("Error DT: " .. tostring(err)) end
     end)
