@@ -241,17 +241,17 @@ local function jalankanDropWL(totalWL, label, arahKiri)
     if bgl > 0 then
         dropItem(BGL, bgl, arahKiri)
         catat(logDrop, "Drop `2" .. bgl .. "x `w" .. namaLock[BGL])
-        sleepMs(360)
+        sleepMs(150)
     end
     if dl > 0 then
         dropItem(DL, dl, arahKiri)
         catat(logDrop, "Drop `2" .. dl .. "x `w" .. namaLock[DL])
-        sleepMs(360)
+        sleepMs(150)
     end
     if wl > 0 then
         dropItem(WL, wl, arahKiri)
         catat(logDrop, "Drop `2" .. wl .. "x `w" .. namaLock[WL])
-        sleepMs(360)
+        sleepMs(150)
     end
     sleepMs(650)
     if label then overlay("`2" .. label .. ": " .. totalWL .. " WL") end
