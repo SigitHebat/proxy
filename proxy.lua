@@ -253,7 +253,7 @@ local function jalankanDropWL(totalWL, label, arahKiri)
         catat(logDrop, "Drop `2" .. wl .. "x `w" .. namaLock[WL])
         sleepMs(150)
     end
-    sleepMs(650)
+    sleepMs(150)
     if label then overlay("`2" .. label .. ": " .. totalWL .. " WL") end
     return isiWL() < sebelum
 end
@@ -1338,7 +1338,7 @@ local function onCommand(pktType, pkt)
         if isCooldown("cd") then return true end
         local n = tonumber(cdArg)
         if not n or n <= 0 then log("`4Format: " .. HOTKEYS.cd .. " <wl>"); return true end
-        if isiWL() < math.floor(n) then log("`4Saldo lock tidak cukup (" .. isiWL() .. " WL)."); return true end
+        if isiWL() < math.floor(n) then log("`4World Lock tidak cukup (" .. isiWL() .. " WL)."); return true end
         dropWLSmart(n, "CD", nil)
         return true
     end
@@ -1546,11 +1546,11 @@ end
 -- =========================================================
 local MODMENU_ITEMS = {
     { id = "sp1",    label = "Set SP1",          cmd = "/sp1",    desc = "Simpan posisi Room 1" },
-    { id = "sp2",    label = "Set SP2",          cmd = "/sp2",    desc = "Simpan posisi Room 2" },
+    { id = "sp2",    label = "Set SP",          cmd = "/sp2",    desc = "Simpan posisi Room 2" },
     { id = "tp",     label = "Take (/tp)",       cmd = "/tp",     desc = "Ambil lock Room 1 & 2" },
     { id = "d1",     label = "Bayar D1",         cmd = "/d1",     desc = "Drop tax Room 1" },
     { id = "d2",     label = "Bayar D2",         cmd = "/d2",     desc = "Drop tax Room 2" },
-    { id = "dt",     label = "Bayar DT",         cmd = "/dt",     desc = "Drop tax di tempat" },
+    { id = "dt",     label = "Drop DT",         cmd = "/dt",     desc = "Drop tax di tempat" },
     { id = "daw",    label = "Drop Semua (/daw)",cmd = "/daw",    desc = "Drop semua lock" },
     { id = "cd10",   label = "CD 10 WL",         cmd = "/cd 10",  desc = "Custom drop 10 WL" },
     { id = "dd1",    label = "DD 1 DL",          cmd = "/dd 1",   desc = "Drop 1 DL" },
