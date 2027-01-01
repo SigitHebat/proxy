@@ -31,7 +31,7 @@ local function keyValid(key)
 end
 
 -- ganti dengan link invite Discord milikmu
-local DISCORD = "https://discord.gg/TprN3BVEk"
+local DISCORD = "https://linktr.ee/FaqqProxy"
 local login = false
 
 local WL, DL, BGL = 242, 1796, 7188
@@ -919,10 +919,10 @@ local function menuOpsi()
         "add_label_with_icon|big|`1Options|left|242|",
         "add_spacer|small|",
         "add_button|ame|Auto /me: " .. status(autoMe) .. "|noflags|0|0|",
-        "add_button|sg|Angka Gems: " .. status(angkaGemsEnabled) .. "|noflags|0|0|",
-        "add_button|bgems|Bubble Gems: " .. status(bubbleGemsEnabled) .. "|noflags|0|0|",
+        "add_button|sg|Show Gems: " .. status(angkaGemsEnabled) .. "|noflags|0|0|",
+        "add_button|bgems|Collect Gems: " .. status(bubbleGemsEnabled) .. "|noflags|0|0|",
         "add_button|aacc|Auto Access: " .. status(autoAccessEnabled) .. "|noflags|0|0|",
-        "add_button|cpref|Prefix Console: " .. status(prefixConsoleEnabled) .. "|noflags|0|0|",
+      --  "add_button|cpref|Prefix Console: " .. status(prefixConsoleEnabled) .. "|noflags|0|0|",
         "add_button|awl|Auto WL ke DL: " .. status(autoWl) .. "|noflags|0|0|",
         "add_button|abgl|Auto BGL Telephone: " .. status(autoBgl) .. "|noflags|0|0|",
         "add_button|hk_menu|`1Buka Hotkeys (Klik/Edit)``|noflags|0|0|",
