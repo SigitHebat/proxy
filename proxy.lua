@@ -69,7 +69,7 @@ local pot = 0
 local menghitung = false
 local sedangDrop = false
 local TAX = 5 -- persen
-local CMD_COOLDOWN_SEC = 1.2
+local CMD_COOLDOWN_SEC = 0.1
 local lastCmdAt = {}
 
 local HOTKEYS = {
@@ -158,7 +158,7 @@ local function sendVar(var, netID)
 end
 
 local function msg(text)
-    sendVar({ v1 = "OnConsoleMessage", v2 = "`2[Posisi] `o" .. tostring(text or "") })
+    sendVar({ v1 = "OnConsoleMessage", v2 = "[ Faqq`1Proxy`0 ] `9" .. tostring(text or "") })
 end
 
 local function log(text)
